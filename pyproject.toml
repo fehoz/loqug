@@ -1,0 +1,4 @@
+[project]
+name = "loqug"
+version = "0.1.0"
+description = "loqug: compact http utility for hsts audit (python)"
